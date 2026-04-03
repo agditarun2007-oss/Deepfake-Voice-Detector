@@ -7,42 +7,7 @@ With the rapid advancement of voice cloning technologies, detecting synthetic au
 The application supports both file upload and live microphone input, making it interactive and suitable for real-time demonstrations.
 
 🏗️ 📊 ARCHITECTURE
-🔁 Pipeline Overview
-Audio Input (Upload / Mic)
-        ↓
-Preprocessing (Librosa)
-        ↓
-Mel Spectrogram Generation
-        ↓
-Image Conversion (128x128)
-        ↓
-CNN Model (TensorFlow/Keras)
-        ↓
-Prediction (Real / Fake)
-        ↓
-Confidence Score + UI Display
-🧠 Model Architecture (CNN)
-Conv2D → ReLU → MaxPooling
-Conv2D → ReLU → MaxPooling
-Conv2D → ReLU → MaxPooling
-Flatten
-Dense Layer
-Dropout (to reduce overfitting)
-Output Layer (Softmax → 2 classes)
-🧰 ⚙️ TECH STACK
-🧠 AI / ML
-TensorFlow / Keras
-Convolutional Neural Networks (CNN)
-🎧 Audio Processing
-Librosa
-NumPy
-📊 Visualization
-Matplotlib
-🌐 Frontend / UI
-Streamlit
-🎤 Input Handling
-sounddevice
-scipy
+<img src="(Screenshot 2026-04-03 223039.png)">
 
 
 ⚙️ 🛠️ SETUP INSTRUCTIONS
