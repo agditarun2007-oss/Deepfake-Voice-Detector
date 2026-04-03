@@ -7,7 +7,7 @@ With the rapid advancement of voice cloning technologies, detecting synthetic au
 The application supports both file upload and live microphone input, making it interactive and suitable for real-time demonstrations.
 
 🏗️ 📊 ARCHITECTURE
-![Architecture Diagram](Screenshot 2026-04-03 223039.png)
+<img src="Screenshot 2026-04-03 223039.png" alt="Alt Text" width="400" height="300">
 
 
 ⚙️ 🛠️ SETUP INSTRUCTIONS
