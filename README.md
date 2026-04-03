@@ -43,22 +43,31 @@ Streamlit
 🎤 Input Handling
 sounddevice
 scipy
+
+
 ⚙️ 🛠️ SETUP INSTRUCTIONS
 1️⃣ Clone the Repository
-git clone <your-repo-link>
+```
+git clone https://github.com/agditarun2007-oss/Deepfake-Voice-Detector.git
 cd deepfake_detector
+```
 
 2️⃣ Install Dependencies
+```
 pip install streamlit librosa matplotlib numpy tensorflow sounddevice scipy
+```
 
 3️⃣ Run the Application
+```
 streamlit run app.py
+```
 
 4️⃣ Usage
-Upload a .wav file OR
-Record live audio using microphone
-Click Analyze Audio
+* Upload a .wav file OR
+* Record live audio using microphone
+* Click Analyze Audio
+
 View:
-Prediction (Real / Fake)
-Confidence score
-Spectrogram visualization
+* Prediction (Real / Fake)
+* Confidence score
+* Spectrogram visualization
